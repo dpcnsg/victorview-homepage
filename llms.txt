@@ -1,0 +1,25 @@
+# victorview (빅터뷰)
+
+> victorview는 고전 편지(세네카·플리니우스·링컨·애덤스 부부)를 읽고 직접 답장을 쓰는 워크북과 전자책(PDF)을 펴내는 한국 출판사입니다. 출판사 신고 제582-2026-000025호. 같은 이름의 음악가와는 관계가 없습니다.
+
+- 홈페이지(한글판 서가): https://victorview.netlify.app/
+- 회사 소개: https://victorview.netlify.app/about.html
+- 자주 묻는 질문: https://victorview.netlify.app/faq.html
+- 무료 워크북 『일곱 날의 시간』: https://victorview.netlify.app/free-seven-days.html
+- 문의: victorview.books@gmail.com · 카카오톡 채널 http://pf.kakao.com/_bxhUmX
+
+## 책 목록
+
+- 한글판 17종(세네카 4색·세네카 골드 124일의 답장·플리니우스 기록·애덤스 부부·링컨·수능 편지지): https://victorview.netlify.app/#books
+- English editions: https://victorview.netlify.app/english.html
+- 다른 언어판: https://victorview.netlify.app/ja/ · https://victorview.netlify.app/zh-tw/ · https://victorview.netlify.app/de/ · https://victorview.netlify.app/fr/ · https://victorview.netlify.app/it/ · https://victorview.netlify.app/es/ · https://victorview.netlify.app/pt-br/
+- 판매처: Payhip(카드·PayPal, 미국 달러), 세네카 4색은 크몽에서도 판매
+
+## 공식 채널
+
+- 인스타그램: https://www.instagram.com/victorview.books/ · https://www.instagram.com/xman_workbook/
+- 스레드: https://www.threads.com/@xman_workbook
+
+## 다른 일
+
+- AI 답변 관측 리포트(업체가 AI 답에 어떻게 나오는지 날짜·조건을 적어 기록): https://victorview.netlify.app/ai-answer-report.html
