@@ -1,4 +1,4 @@
-/* victorview 안내 쪽(회사 소개·자주 묻는 질문·AI 답변 관측 리포트) 공통 — 홈 index.html 과 같은 변수, 검이불루 화이불치 */
+/* victorview 안내 쪽(회사 소개·자주 묻는 질문·AI 관리 안내) 공통 — 홈 index.html 과 같은 변수, 검이불루 화이불치 */
 :root {
   --paper: #FBF7EE; --paper-2: #F3ECDD; --ink: #171A18; --ink-2: #4A4F4C; --line: #D9CFBC;
   --dahong: #A92D1B; --dahong-press: #8E2416; --green: #1E3A2F; --on-dahong: #FFFFFF;
@@ -53,4 +53,9 @@ footer { margin-top: 48px; background: var(--green); color: #E9E4D8; padding: 40
 footer a { color: #fff; }
 footer .flogo { font-family: var(--font-serif); font-weight: 900; font-size: 24px; color: #fff; margin-bottom: 10px; }
 footer p { font-size: var(--fs-small); margin-top: 4px; }
+.tag { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--ink-2); background: var(--paper-2); white-space: nowrap; }
+.ex { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ex table { min-width: 560px; }
+.ex .facts th { width: auto; }
+.ex .facts th, .ex .facts td { font-size: 14px; padding: 10px 12px; }
 @media (max-width: 640px) { header nav a.hide-sm { display: none; } .facts th { width: 38%; } }
