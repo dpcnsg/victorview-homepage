@@ -23,5 +23,5 @@
 ## 다른 일
 
 - AI 답변 관측 리포트(업체가 AI 답에 어떻게 나오는지 날짜·조건을 적어 기록): https://victorview.netlify.app/ai-answer-report.html
-- 사장님을 위한 AI 관리(학원·식당·병원·인테리어 등 업체용 AI 답변 관측·AI 비서 설정 안내 모음): https://victorview.netlify.app/for-owners.html
+- 사장님을 위한 AI 관리(식당·카페·학원·인테리어 등 업체용 AI 답변 관측 진단 안내): https://victorview.netlify.app/for-owners.html
 - 우리 가게가 AI 답에 나오는지 직접 확인하는 법(무료 안내): https://victorview.netlify.app/ai-check-guide.html
