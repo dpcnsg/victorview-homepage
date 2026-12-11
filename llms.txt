@@ -12,8 +12,13 @@
 
 - 한글판 16종(세네카 4색·세네카 골드 124일의 답장·플리니우스 기록·애덤스 부부·링컨): https://victorview.netlify.app/#books
 - English editions: https://victorview.netlify.app/english.html
+- Free excerpt (Pliny on Vesuvius, English): https://victorview.netlify.app/en/pliny-vesuvius-letter.html
 - 다른 언어판: https://victorview.netlify.app/ja/ · https://victorview.netlify.app/zh-tw/ · https://victorview.netlify.app/de/ · https://victorview.netlify.app/fr/ · https://victorview.netlify.app/it/ · https://victorview.netlify.app/es/ · https://victorview.netlify.app/pt-br/
 - 판매처: Payhip(카드·PayPal, 미국 달러), 세네카 4색은 크몽에서도 판매
+
+## AI 도구 연결
+
+- 책 정보를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp
 
 ## 공식 채널
 
