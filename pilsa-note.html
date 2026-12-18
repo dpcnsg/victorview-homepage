@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>필사 노트 견본 · 세네카에게 답장 쓰기 | victorview</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="description" content="세네카 편지 여덟 대목을 따라 쓰고, 한 번 더 쓰고, 세네카에게 답장을 쓰는 필사 노트 견본 20쪽입니다. 가입 없이 바로 내려받을 수 있습니다.">
+<link rel="canonical" href="https://victorview.netlify.app/pilsa-note.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="필사 노트 견본 · 세네카에게 답장 쓰기 | victorview">
+<meta property="og:description" content="세네카 편지 여덟 대목을 따라 쓰고 답장을 쓰는 필사 노트 견본 20쪽, 무료로 내려받기.">
+<meta property="og:image" content="https://victorview.netlify.app/covers/ko/16.jpg">
+<meta property="og:url" content="https://victorview.netlify.app/pilsa-note.html">
+<style>
+:root{--bg:#fff;--soft:#f4f6f9;--ink:#1b2a41;--sub:#5b6577;--line:#e2e6ec;--accent:#d7263d;--font:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;}
+*{box-sizing:border-box}html,body{margin:0;background:var(--soft);color:var(--ink);font-family:var(--font);line-height:1.7}
+.wrap{max-width:720px;margin:auto;padding:28px 18px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 20px;margin-top:18px}
+h1{font-size:1.5rem;margin:.2em 0}.sub{color:var(--sub)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--ink);background:var(--ink);color:#fff;font:inherit;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink)}
+.dot{color:var(--accent)}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;margin-bottom:4px}label{display:block;margin:8px 0}
+.small{font-size:.85rem;color:var(--sub)}
+a.home{text-decoration:none;font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="./">victorview</a>
+  <h1>필사 노트 견본<span class="dot">.</span></h1>
+  <p class="sub">세네카가 벗 루킬리우스에게 쓴 편지 여덟 대목을 따라 쓰고, 보지 않고 한 번 더 쓰고, 세네카에게 짧은 답장을 써 보는 노트입니다. 문장은 우리 책 『나의 시간』의 번역 그대로입니다.</p>
+
+  <div class="card">
+    <h2>견본 내려받기</h2>
+    <p>앞표지와 속지 20쪽, 가입 없이 바로 받을 수 있습니다. 집에서 인쇄해 써 보셔도 됩니다.</p>
+    <p><a class="btn" href="assets/pilsa/pilsa-note-sample.pdf" download>속지 20쪽 PDF 받기</a>
+       <a class="btn ghost" href="assets/pilsa/pilsa-note-cover.pdf" download>앞표지 PDF</a></p>
+  </div>
+
+  <div class="card">
+    <h2>종이 노트로 나오면 받아 보실래요?</h2>
+    <p>지금은 견본만 있습니다. 실물로 갖고 싶은 분이 충분하면 종이책으로 만들겠습니다. 하나만 골라 주세요.</p>
+    <form name="pilsa-note" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/pilsa-note-thanks.html">
+      <input type="hidden" name="form-name" value="pilsa-note">
+      <p hidden><label>비워 두세요 <input name="bot-field"></label></p>
+      <fieldset>
+        <legend>종이 노트로 나오면 받아 보고 싶으신가요?</legend>
+        <label><input type="radio" name="choice" value="실물로 사고 싶다" required> 종이 노트로 나오면 사고 싶어요</label>
+        <label><input type="radio" name="choice" value="견본으로 충분" > 지금은 견본으로 충분해요</label>
+      </fieldset>
+      <p><button class="btn" type="submit">보내기</button></p>
+      <p class="small">이름과 연락처는 받지 않습니다. 선택한 항목만 확인합니다.</p>
+    </form>
+  </div>
+</div>
+</body>
+</html>

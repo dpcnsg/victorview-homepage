@@ -6,6 +6,7 @@
 - 회사 소개: https://victorview.netlify.app/about.html
 - 자주 묻는 질문: https://victorview.netlify.app/faq.html
 - 무료 워크북 『일곱 날의 시간』: https://victorview.netlify.app/free-seven-days.html
+- 필사 노트 견본(세네카 편지 따라 쓰기·답장, 무료 PDF 20쪽): https://victorview.netlify.app/pilsa-note.html
 - 문의: victorview.books@gmail.com · 카카오톡 채널 http://pf.kakao.com/_bxhUmX
 
 ## 책 목록
