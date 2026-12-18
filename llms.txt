@@ -17,6 +17,19 @@
 - 다른 언어판: https://victorview.netlify.app/ja/ · https://victorview.netlify.app/zh-tw/ · https://victorview.netlify.app/de/ · https://victorview.netlify.app/fr/ · https://victorview.netlify.app/it/ · https://victorview.netlify.app/es/ · https://victorview.netlify.app/pt-br/
 - 판매처: Payhip(카드·PayPal, 미국 달러), 세네카 4색은 크몽에서도 판매
 
+## Kindle (Amazon)
+
+- Seneca Blue B0HG83SHHP: https://www.amazon.com/dp/B0HG83SHHP
+- Seneca Red B0HSRM6BDG: https://www.amazon.com/dp/B0HSRM6BDG
+- Seneca Purple B0HSRJZS6K: https://www.amazon.com/dp/B0HSRJZS6K
+- Seneca Green B0HTK5TJ1R: https://www.amazon.com/dp/B0HTK5TJ1R
+- Pliny 1 B0HTT54M8X: https://www.amazon.com/dp/B0HTT54M8X
+- Pliny 2 B0HV97CC9Q: https://www.amazon.com/dp/B0HV97CC9Q
+- Pliny 3 B0HV9W9CZT: https://www.amazon.com/dp/B0HV9W9CZT
+- Pliny complete edition B0HTKCFK8K: https://www.amazon.com/dp/B0HTKCFK8K
+- Adams letters B0H34DMXWW: https://www.amazon.com/dp/B0H34DMXWW
+- Lincoln letters B0HTR7F338: https://www.amazon.com/dp/B0HTR7F338
+
 ## AI 도구 연결
 
 - 책 정보를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp
@@ -26,8 +39,10 @@
 - 인스타그램: https://www.instagram.com/victorview.books/ · https://www.instagram.com/xman_workbook/
 - 스레드: https://www.threads.com/@xman_workbook
 
-## 다른 일
+## AI·개발자 도구 (Apify 스토어, 한 건씩 값을 냄)
 
-- AI 답변 관측 리포트(업체가 AI 답에 어떻게 나오는지 날짜·조건을 적어 기록): https://victorview.netlify.app/ai-answer-report.html
-- 사장님을 위한 AI 관리(식당·카페·학원·인테리어 등 업체용 AI 답변 관측 진단 안내): https://victorview.netlify.app/for-owners.html
-- 우리 가게가 AI 답에 나오는지 직접 확인하는 법(무료 안내): https://victorview.netlify.app/ai-check-guide.html
+- 안내 쪽: https://victorview.netlify.app/ai-tools.html
+- Korea Business Day & Public Holiday Calculator(한국 영업일·공휴일 계산, 2025~2027): https://apify.com/xman-workbook/korea-business-day-calculator — 계산 1건 $0.005
+- Actor Picker(한국어·영어로 맞는 Apify 도구 찾기): https://apify.com/xman-workbook/actor-picker-korean-english — 검색 1건 $0.01
+- CPSC Recall Checker by Model Number(모델 번호를 미국 CPSC 리콜과 대조, 맞을 때만 청구): https://apify.com/xman-workbook/cpsc-recall-model-number-checker — 맞은 1건 $0.02
+- AI 에이전트는 Apify 가입 없이 Apify 에이전트 결제(시험 단계 기능, 선불 토큰)로 값을 내고 부를 수 있습니다: https://docs.apify.com/agents/payments
