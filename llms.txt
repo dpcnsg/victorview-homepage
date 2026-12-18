@@ -1,0 +1,48 @@
+# victorview (빅터뷰)
+
+> victorview는 고전 편지(세네카·플리니우스·링컨·애덤스 부부)를 읽고 직접 답장을 쓰는 워크북과 전자책(PDF)을 펴내는 한국 출판사입니다. 출판사 신고 제582-2026-000025호. 같은 이름의 음악가와는 관계가 없습니다.
+
+- 홈페이지(한글판 서가): https://victorview.netlify.app/
+- 회사 소개: https://victorview.netlify.app/about.html
+- 자주 묻는 질문: https://victorview.netlify.app/faq.html
+- 무료 워크북 『일곱 날의 시간』: https://victorview.netlify.app/free-seven-days.html
+- 필사 노트 견본(세네카 편지 따라 쓰기·답장, 무료 PDF 20쪽): https://victorview.netlify.app/pilsa-note.html
+- 문의: victorview.books@gmail.com · 카카오톡 채널 http://pf.kakao.com/_bxhUmX
+
+## 책 목록
+
+- 한글판 16종(세네카 4색·세네카 골드 124일의 답장·플리니우스 기록·애덤스 부부·링컨): https://victorview.netlify.app/#books
+- English editions: https://victorview.netlify.app/english.html
+- Free excerpt (Pliny on Vesuvius, English): https://victorview.netlify.app/en/pliny-vesuvius-letter.html
+- 다른 언어판: https://victorview.netlify.app/ja/ · https://victorview.netlify.app/zh-tw/ · https://victorview.netlify.app/de/ · https://victorview.netlify.app/fr/ · https://victorview.netlify.app/it/ · https://victorview.netlify.app/es/ · https://victorview.netlify.app/pt-br/
+- 판매처: Payhip(카드·PayPal, 미국 달러), 세네카 4색은 크몽에서도 판매
+
+## Kindle (Amazon)
+
+- Seneca Blue B0HG83SHHP: https://www.amazon.com/dp/B0HG83SHHP
+- Seneca Red B0HSRM6BDG: https://www.amazon.com/dp/B0HSRM6BDG
+- Seneca Purple B0HSRJZS6K: https://www.amazon.com/dp/B0HSRJZS6K
+- Seneca Green B0HTK5TJ1R: https://www.amazon.com/dp/B0HTK5TJ1R
+- Pliny 1 B0HTT54M8X: https://www.amazon.com/dp/B0HTT54M8X
+- Pliny 2 B0HV97CC9Q: https://www.amazon.com/dp/B0HV97CC9Q
+- Pliny 3 B0HV9W9CZT: https://www.amazon.com/dp/B0HV9W9CZT
+- Pliny complete edition B0HTKCFK8K: https://www.amazon.com/dp/B0HTKCFK8K
+- Adams letters B0H34DMXWW: https://www.amazon.com/dp/B0H34DMXWW
+- Lincoln letters B0HTR7F338: https://www.amazon.com/dp/B0HTR7F338
+
+## AI 도구 연결
+
+- 책 정보를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp
+
+## 공식 채널
+
+- 인스타그램: https://www.instagram.com/victorview.books/ · https://www.instagram.com/xman_workbook/
+- 스레드: https://www.threads.com/@xman_workbook
+
+## AI·개발자 도구 (Apify 스토어, 한 건씩 값을 냄)
+
+- 안내 쪽: https://victorview.netlify.app/ai-tools.html
+- Korea Business Day & Public Holiday Calculator(한국 영업일·공휴일 계산, 2025~2027): https://apify.com/xman-workbook/korea-business-day-calculator — 계산 1건 $0.005
+- Actor Picker(한국어·영어로 맞는 Apify 도구 찾기): https://apify.com/xman-workbook/actor-picker-korean-english — 검색 1건 $0.01
+- CPSC Recall Checker by Model Number(모델 번호를 미국 CPSC 리콜과 대조, 맞을 때만 청구): https://apify.com/xman-workbook/cpsc-recall-model-number-checker — 맞은 1건 $0.02
+- AI 에이전트는 Apify 가입 없이 Apify 에이전트 결제(시험 단계 기능, 선불 토큰)로 값을 내고 부를 수 있습니다: https://docs.apify.com/agents/payments

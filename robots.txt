@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# 모든 검색·AI 로봇 허용(Googlebot, Google-Extended, Yeti(네이버), Daum, GPTBot, ClaudeBot, PerplexityBot 등 막지 않음)
+# DAUM_WEBMASTER_LINE_HERE
+
 Sitemap: https://victorview.netlify.app/sitemap.xml

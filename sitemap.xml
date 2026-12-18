@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://victorview.netlify.app/</loc>
+    <lastmod>2026-11-08</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://victorview.netlify.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://victorview.netlify.app/english.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://victorview.netlify.app/ja/"/>
@@ -119,5 +120,26 @@
   </url>
   <url>
     <loc>https://victorview.netlify.app/free-seven-days.html</loc>
+    <lastmod>2026-11-08</lastmod>
+  </url>
+  <url>
+    <loc>https://victorview.netlify.app/pilsa-note.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://victorview.netlify.app/about.html</loc>
+    <lastmod>2026-11-08</lastmod>
+  </url>
+  <url>
+    <loc>https://victorview.netlify.app/faq.html</loc>
+    <lastmod>2026-11-08</lastmod>
+  </url>
+  <url>
+    <loc>https://victorview.netlify.app/ai-tools.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://victorview.netlify.app/en/pliny-vesuvius-letter.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

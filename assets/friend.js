@@ -3,7 +3,6 @@
    이름은 # 뒤에만 담아 서버로 가지 않는다. 책은 아래 목록에 있는 것만, 이름은 글자·숫자·빈칸 12자까지 받는다. */
 (function () {
   var BOOKS = [
-    ['suneung', '수능 전날 밤, 부모가 쓰는 편지 한 장', 'X3EyN', '3.99', '18', '시험 전날 자녀에게 건네는 편지지입니다. 세네카 편지 한 대목과 네 칸 순서, 접어 건네는 편지지 2장이 든 A5 8쪽 인쇄용 PDF입니다.'],
     ['blue', '세네카 블루 · 나의 시간', '4XR9p', '6.99', '01', '세네카가 벗에게 보낸 편지 30통을 읽고, 하루 한 통 답장을 쓰는 워크북입니다. 바쁜 하루에서 내 시간을 돌아보는 책입니다.'],
     ['red', '세네카 레드 · 잠시 멈춤', 'HPno2', '6.99', '02', '세네카의 『분노에 대하여』에서 고른 21장을 읽고 답장을 쓰는 워크북입니다. 화가 날 때 멈추어 돌아보는 책입니다.'],
     ['purple', '세네카 퍼플 · 일곱 밤의 편지', 'fWo17', '3.99', '03', '잠들기 전에 읽는 세네카의 편지 7통에 답장을 쓰는 워크북입니다. 일곱 밤이면 끝납니다.'],
@@ -21,9 +20,6 @@
     ['adams', '애덤스 부부 · 나의 가장 사랑스러운 벗에게', '7V4tg', '10.99', '15', '미국 독립 혁명기에 떨어져 지낸 애덤스 부부가 주고받은 편지 21통입니다. 멀리 있는 가족에게 마음을 전하고 싶을 때 읽는 책입니다.'],
     ['lincoln', '링컨 · 일하는 것만이 치료다', 'Vs3Av', '11.99', '17', '돈과 일에 관한 링컨의 편지 22통을 읽는 책입니다. 돈과 일을 대하는 태도를 돌아보며 읽는 책입니다.']
   ];
-  // 카카오 공식 공유(친구 선택 창)용 JavaScript 키. 시장이 카카오 개발자 앱을 등록해 받으면 여기에 넣는다. 비어 있으면 휴대폰 공유창·복사로 보낸다.
-  var KAKAO_KEY = '';
-  var KAKAO_SDK = 'https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js';
   function $(id) { return document.getElementById(id); }
   function book(id) { return BOOKS.filter(function (b) { return b[0] === id; })[0] || null; }
   function clean(v) { return String(v || '').replace(/[^\p{L}\p{N} ]/gu, '').trim().slice(0, 12); }
@@ -89,15 +85,9 @@
     };
     ['s-from', 's-to', 's-why', 's-book'].forEach(function (id) { $(id).addEventListener('input', ready); });
     [].forEach.call(document.querySelectorAll('.fr-chip'), function (c) { c.addEventListener('click', function () { $('s-why').value = c.textContent; ready(); }); });
-    if (KAKAO_KEY && ref) {
-      var sdk = document.createElement('script');
-      sdk.src = KAKAO_SDK;
-      sdk.onload = function () { try { Kakao.init(KAKAO_KEY); } catch (e) {} };
-      document.head.appendChild(sdk);
-    }
     // 바로 보내기 창이 없는 곳(PC, 카톡 안 브라우저)에서는 복사를 대표 단추로 보여 준다.
     var canShare = !!navigator.share && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    if (!canShare && !KAKAO_KEY) {
+    if (!canShare) {
       $('s-share').hidden = true;
       $('s-copy').classList.remove('fr-ghost');
       $('s-copy').textContent = '메시지 복사해서 보내기';
@@ -116,21 +106,6 @@
     $('s-share').addEventListener('click', function () {
       if (!need()) return;
       var m = ready();
-      if (window.Kakao && Kakao.isInitialized && Kakao.isInitialized()) {
-        var bk = book(sel.value), fn = clean($('s-from').value), tn = clean($('s-to').value), wy = cleanWhy($('s-why').value);
-        var lk = { mobileWebUrl: m.url, webUrl: m.url };
-        Kakao.Share.sendDefault({
-          objectType: 'feed',
-          content: {
-            title: (ref ? '[광고·추천 보상] ' : '') + tn + ' 님, ' + fn + ' 님이 『' + short(bk) + '』' + eul(short(bk)) + ' 추천하셨습니다',
-            description: '“' + wy + '”' + (ref ? ' 이 코드로 구매하면 추천인에게 책 쿠폰 적립액이 생깁니다. 조건과 한도가 있습니다.' : ' [출판사 안내] 오픈 기념 추천 이벤트가 열렸습니다.'),
-            imageUrl: location.origin + '/covers/og-gift.png',
-            link: lk
-          },
-          buttons: [{ title: '선물 상자 열기', link: lk }]
-        });
-        return;
-      }
       if (canShare) {
         navigator.share({ title: m.title, text: m.text }).catch(function () {});
       } else {
