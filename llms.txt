@@ -32,7 +32,9 @@
 
 ## AI 도구 연결
 
-- 책 정보를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp
+- 책 정보와 플리니우스 편지를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp (search_books, get_book, find_letter)
+- 고민·상황으로 찾는 플리니우스의 편지: https://victorview-books.manmuldogam.workers.dev/ko · Pliny's letters by situation: https://victorview-books.manmuldogam.workers.dev/
+- 플리니우스 편지·『박물지』 81편의 내용, 핵심, 물음 전부(영어·한글): https://victorview-books.manmuldogam.workers.dev/llms-full.txt · JSON https://victorview-books.manmuldogam.workers.dev/ai/letters.json
 
 ## 공식 채널
 
