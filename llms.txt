@@ -11,7 +11,9 @@
 
 ## 책 목록
 
-- 한글판 16종(세네카 4색·세네카 골드 124일의 답장·플리니우스 기록·애덤스 부부·링컨): https://victorview.netlify.app/#books
+- 한글판 18종(세네카 4색·세네카 골드 124일의 답장·플리니우스 기록·애덤스 부부·링컨): https://victorview.netlify.app/#books
+- 『베수비오의 편지』(플리니우스 편지 24통 전문 번역, PDF·EPUB, US$6.99): https://payhip.com/b/LeYQk
+- 『사람에게 지친 날, 하루 한 통 30일 편지』(PDF 2종, US$6.99): https://payhip.com/b/o9gXF
 - English editions: https://victorview.netlify.app/english.html
 - Free excerpt (Pliny on Vesuvius, English): https://victorview.netlify.app/en/pliny-vesuvius-letter.html
 - 다른 언어판: https://victorview.netlify.app/ja/ · https://victorview.netlify.app/zh-tw/ · https://victorview.netlify.app/de/ · https://victorview.netlify.app/fr/ · https://victorview.netlify.app/it/ · https://victorview.netlify.app/es/ · https://victorview.netlify.app/pt-br/
@@ -26,13 +28,16 @@
 - Pliny 1 B0HTT54M8X: https://www.amazon.com/dp/B0HTT54M8X
 - Pliny 2 B0HV97CC9Q: https://www.amazon.com/dp/B0HV97CC9Q
 - Pliny 3 B0HV9W9CZT: https://www.amazon.com/dp/B0HV9W9CZT
+- Pliny 4 B0HXCJ3WS1: https://www.amazon.com/dp/B0HXCJ3WS1
 - Pliny complete edition B0HTKCFK8K: https://www.amazon.com/dp/B0HTKCFK8K
 - Adams letters B0H34DMXWW: https://www.amazon.com/dp/B0H34DMXWW
 - Lincoln letters B0HTR7F338: https://www.amazon.com/dp/B0HTR7F338
 
 ## AI 도구 연결
 
-- 책 정보를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp
+- 책 정보와 플리니우스 편지를 묻는 MCP 창구: https://victorview-books.manmuldogam.workers.dev/mcp (search_books, get_book, find_letter)
+- 고민·상황으로 찾는 플리니우스의 편지: https://victorview-books.manmuldogam.workers.dev/ko · Pliny's letters by situation: https://victorview-books.manmuldogam.workers.dev/
+- 플리니우스 편지·『박물지』 81편의 내용, 핵심, 물음 전부(영어·한글): https://victorview-books.manmuldogam.workers.dev/llms-full.txt · JSON https://victorview-books.manmuldogam.workers.dev/ai/letters.json
 
 ## 공식 채널
 
